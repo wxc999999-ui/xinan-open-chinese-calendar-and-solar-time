@@ -1,0 +1,61 @@
+index,pillar_zh,slug,pinyin,english_name,heavenly_stem_zh,heavenly_stem_element,earthly_branch_zh,earthly_branch_zodiac,earthly_branch_element,nayin_zh,nayin_en,recent_gregorian_year,is_2027_annual_pillar,license
+1,甲子,jia-zi,Jia Zi,Yang Wood Rat,甲,Yang Wood,子,Rat,Water,海中金,Sea Metal,1984,False,CC-BY-4.0
+2,乙丑,yi-chou,Yi Chou,Yin Wood Ox,乙,Yin Wood,丑,Ox,Earth,海中金,Sea Metal,1985,False,CC-BY-4.0
+3,丙寅,bing-yin,Bing Yin,Yang Fire Tiger,丙,Yang Fire,寅,Tiger,Wood,爐中火,Furnace Fire,1986,False,CC-BY-4.0
+4,丁卯,ding-mao,Ding Mao,Yin Fire Rabbit,丁,Yin Fire,卯,Rabbit,Wood,爐中火,Furnace Fire,1987,False,CC-BY-4.0
+5,戊辰,wu-chen,Wu Chen,Yang Earth Dragon,戊,Yang Earth,辰,Dragon,Earth,大林木,Great Forest Wood,1988,False,CC-BY-4.0
+6,己巳,ji-si,Ji Si,Yin Earth Snake,己,Yin Earth,巳,Snake,Fire,大林木,Great Forest Wood,1989,False,CC-BY-4.0
+7,庚午,geng-wu,Geng Wu,Yang Metal Horse,庚,Yang Metal,午,Horse,Fire,路旁土,Roadside Earth,1990,False,CC-BY-4.0
+8,辛未,xin-wei,Xin Wei,Yin Metal Goat,辛,Yin Metal,未,Goat,Earth,路旁土,Roadside Earth,1991,False,CC-BY-4.0
+9,壬申,ren-shen,Ren Shen,Yang Water Monkey,壬,Yang Water,申,Monkey,Metal,劍鋒金,Sword-Edge Metal,1992,False,CC-BY-4.0
+10,癸酉,gui-you,Gui You,Yin Water Rooster,癸,Yin Water,酉,Rooster,Metal,劍鋒金,Sword-Edge Metal,1993,False,CC-BY-4.0
+11,甲戌,jia-xu,Jia Xu,Yang Wood Dog,甲,Yang Wood,戌,Dog,Earth,山頭火,Mountain-Top Fire,1994,False,CC-BY-4.0
+12,乙亥,yi-hai,Yi Hai,Yin Wood Pig,乙,Yin Wood,亥,Pig,Water,山頭火,Mountain-Top Fire,1995,False,CC-BY-4.0
+13,丙子,bing-zi,Bing Zi,Yang Fire Rat,丙,Yang Fire,子,Rat,Water,澗下水,Ravine Water,1996,False,CC-BY-4.0
+14,丁丑,ding-chou,Ding Chou,Yin Fire Ox,丁,Yin Fire,丑,Ox,Earth,澗下水,Ravine Water,1997,False,CC-BY-4.0
+15,戊寅,wu-yin,Wu Yin,Yang Earth Tiger,戊,Yang Earth,寅,Tiger,Wood,城頭土,City-Wall Earth,1998,False,CC-BY-4.0
+16,己卯,ji-mao,Ji Mao,Yin Earth Rabbit,己,Yin Earth,卯,Rabbit,Wood,城頭土,City-Wall Earth,1999,False,CC-BY-4.0
+17,庚辰,geng-chen,Geng Chen,Yang Metal Dragon,庚,Yang Metal,辰,Dragon,Earth,白蠟金,White Wax Metal,2000,False,CC-BY-4.0
+18,辛巳,xin-si,Xin Si,Yin Metal Snake,辛,Yin Metal,巳,Snake,Fire,白蠟金,White Wax Metal,2001,False,CC-BY-4.0
+19,壬午,ren-wu,Ren Wu,Yang Water Horse,壬,Yang Water,午,Horse,Fire,楊柳木,Willow Wood,2002,False,CC-BY-4.0
+20,癸未,gui-wei,Gui Wei,Yin Water Goat,癸,Yin Water,未,Goat,Earth,楊柳木,Willow Wood,2003,False,CC-BY-4.0
+21,甲申,jia-shen,Jia Shen,Yang Wood Monkey,甲,Yang Wood,申,Monkey,Metal,泉中水,Spring Water,2004,False,CC-BY-4.0
+22,乙酉,yi-you,Yi You,Yin Wood Rooster,乙,Yin Wood,酉,Rooster,Metal,泉中水,Spring Water,2005,False,CC-BY-4.0
+23,丙戌,bing-xu,Bing Xu,Yang Fire Dog,丙,Yang Fire,戌,Dog,Earth,屋上土,Rooftop Earth,2006,False,CC-BY-4.0
+24,丁亥,ding-hai,Ding Hai,Yin Fire Pig,丁,Yin Fire,亥,Pig,Water,屋上土,Rooftop Earth,2007,False,CC-BY-4.0
+25,戊子,wu-zi,Wu Zi,Yang Earth Rat,戊,Yang Earth,子,Rat,Water,霹靂火,Thunderbolt Fire,2008,False,CC-BY-4.0
+26,己丑,ji-chou,Ji Chou,Yin Earth Ox,己,Yin Earth,丑,Ox,Earth,霹靂火,Thunderbolt Fire,2009,False,CC-BY-4.0
+27,庚寅,geng-yin,Geng Yin,Yang Metal Tiger,庚,Yang Metal,寅,Tiger,Wood,松柏木,Pine & Cypress Wood,2010,False,CC-BY-4.0
+28,辛卯,xin-mao,Xin Mao,Yin Metal Rabbit,辛,Yin Metal,卯,Rabbit,Wood,松柏木,Pine & Cypress Wood,2011,False,CC-BY-4.0
+29,壬辰,ren-chen,Ren Chen,Yang Water Dragon,壬,Yang Water,辰,Dragon,Earth,長流水,Long-Flowing Water,2012,False,CC-BY-4.0
+30,癸巳,gui-si,Gui Si,Yin Water Snake,癸,Yin Water,巳,Snake,Fire,長流水,Long-Flowing Water,2013,False,CC-BY-4.0
+31,甲午,jia-wu,Jia Wu,Yang Wood Horse,甲,Yang Wood,午,Horse,Fire,沙中金,Sand Metal,2014,False,CC-BY-4.0
+32,乙未,yi-wei,Yi Wei,Yin Wood Goat,乙,Yin Wood,未,Goat,Earth,沙中金,Sand Metal,2015,False,CC-BY-4.0
+33,丙申,bing-shen,Bing Shen,Yang Fire Monkey,丙,Yang Fire,申,Monkey,Metal,山下火,Mountain-Foot Fire,2016,False,CC-BY-4.0
+34,丁酉,ding-you,Ding You,Yin Fire Rooster,丁,Yin Fire,酉,Rooster,Metal,山下火,Mountain-Foot Fire,2017,False,CC-BY-4.0
+35,戊戌,wu-xu,Wu Xu,Yang Earth Dog,戊,Yang Earth,戌,Dog,Earth,平地木,Flatland Wood,2018,False,CC-BY-4.0
+36,己亥,ji-hai,Ji Hai,Yin Earth Pig,己,Yin Earth,亥,Pig,Water,平地木,Flatland Wood,2019,False,CC-BY-4.0
+37,庚子,geng-zi,Geng Zi,Yang Metal Rat,庚,Yang Metal,子,Rat,Water,壁上土,Wall Earth,2020,False,CC-BY-4.0
+38,辛丑,xin-chou,Xin Chou,Yin Metal Ox,辛,Yin Metal,丑,Ox,Earth,壁上土,Wall Earth,2021,False,CC-BY-4.0
+39,壬寅,ren-yin,Ren Yin,Yang Water Tiger,壬,Yang Water,寅,Tiger,Wood,金箔金,Gold Foil Metal,2022,False,CC-BY-4.0
+40,癸卯,gui-mao,Gui Mao,Yin Water Rabbit,癸,Yin Water,卯,Rabbit,Wood,金箔金,Gold Foil Metal,2023,False,CC-BY-4.0
+41,甲辰,jia-chen,Jia Chen,Yang Wood Dragon,甲,Yang Wood,辰,Dragon,Earth,覆燈火,Lamp Fire,2024,False,CC-BY-4.0
+42,乙巳,yi-si,Yi Si,Yin Wood Snake,乙,Yin Wood,巳,Snake,Fire,覆燈火,Lamp Fire,2025,False,CC-BY-4.0
+43,丙午,bing-wu,Bing Wu,Yang Fire Horse,丙,Yang Fire,午,Horse,Fire,天河水,Milky Way Water,2026,False,CC-BY-4.0
+44,丁未,ding-wei,Ding Wei,Yin Fire Goat,丁,Yin Fire,未,Goat,Earth,天河水,Milky Way Water,2027,True,CC-BY-4.0
+45,戊申,wu-shen,Wu Shen,Yang Earth Monkey,戊,Yang Earth,申,Monkey,Metal,大驛土,Highway Earth,2028,False,CC-BY-4.0
+46,己酉,ji-you,Ji You,Yin Earth Rooster,己,Yin Earth,酉,Rooster,Metal,大驛土,Highway Earth,2029,False,CC-BY-4.0
+47,庚戌,geng-xu,Geng Xu,Yang Metal Dog,庚,Yang Metal,戌,Dog,Earth,釵釧金,Hairpin Metal,2030,False,CC-BY-4.0
+48,辛亥,xin-hai,Xin Hai,Yin Metal Pig,辛,Yin Metal,亥,Pig,Water,釵釧金,Hairpin Metal,2031,False,CC-BY-4.0
+49,壬子,ren-zi,Ren Zi,Yang Water Rat,壬,Yang Water,子,Rat,Water,桑柘木,Mulberry Wood,2032,False,CC-BY-4.0
+50,癸丑,gui-chou,Gui Chou,Yin Water Ox,癸,Yin Water,丑,Ox,Earth,桑柘木,Mulberry Wood,2033,False,CC-BY-4.0
+51,甲寅,jia-yin,Jia Yin,Yang Wood Tiger,甲,Yang Wood,寅,Tiger,Wood,大溪水,Great Stream Water,2034,False,CC-BY-4.0
+52,乙卯,yi-mao,Yi Mao,Yin Wood Rabbit,乙,Yin Wood,卯,Rabbit,Wood,大溪水,Great Stream Water,2035,False,CC-BY-4.0
+53,丙辰,bing-chen,Bing Chen,Yang Fire Dragon,丙,Yang Fire,辰,Dragon,Earth,沙中土,Sand Earth,2036,False,CC-BY-4.0
+54,丁巳,ding-si,Ding Si,Yin Fire Snake,丁,Yin Fire,巳,Snake,Fire,沙中土,Sand Earth,2037,False,CC-BY-4.0
+55,戊午,wu-wu,Wu Wu,Yang Earth Horse,戊,Yang Earth,午,Horse,Fire,天上火,Heavenly Fire,2038,False,CC-BY-4.0
+56,己未,ji-wei,Ji Wei,Yin Earth Goat,己,Yin Earth,未,Goat,Earth,天上火,Heavenly Fire,2039,False,CC-BY-4.0
+57,庚申,geng-shen,Geng Shen,Yang Metal Monkey,庚,Yang Metal,申,Monkey,Metal,石榴木,Pomegranate Wood,2040,False,CC-BY-4.0
+58,辛酉,xin-you,Xin You,Yin Metal Rooster,辛,Yin Metal,酉,Rooster,Metal,石榴木,Pomegranate Wood,2041,False,CC-BY-4.0
+59,壬戌,ren-xu,Ren Xu,Yang Water Dog,壬,Yang Water,戌,Dog,Earth,大海水,Great Ocean Water,2042,False,CC-BY-4.0
+60,癸亥,gui-hai,Gui Hai,Yin Water Pig,癸,Yin Water,亥,Pig,Water,大海水,Great Ocean Water,2043,False,CC-BY-4.0

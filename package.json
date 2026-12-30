@@ -1,0 +1,29 @@
+{
+  "name": "@canwee/true-solar-time",
+  "version": "1.0.0",
+  "description": "Zero-dependency True Solar Time (Local Apparent Solar Time) calculator & open Chinese calendar/Sexagenary Cycle datasets maintained by XinAn (canwee.xyz).",
+  "type": "module",
+  "main": "./src/trueSolarTime.mjs",
+  "exports": {
+    ".": "./src/trueSolarTime.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "true-solar-time",
+    "equation-of-time",
+    "bazi",
+    "chinese-calendar",
+    "sexagenary-cycle",
+    "sixty-jiazi",
+    "astronomy",
+    "solar-terms"
+  ],
+  "homepage": "https://canwee.xyz/zh-hant/lifebook/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wxc999999-ui/xinan-open-chinese-calendar-and-solar-time.git"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,51 @@
+slug,city_zh_hant,city_en,country_en,longitude_deg,standard_meridian_deg,longitude_offset_minutes,iana_timezone,standard_utc,historical_dst_note,license,canonical_source
+taipei,台北,Taipei,Taiwan,121.5654,120.0,6.26,Asia/Taipei,UTC+8,"1945–1961, 1974–1975, 1979 (no DST since 1980)",CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+hong-kong,香港,Hong Kong,Hong Kong,114.1694,120.0,-23.32,Asia/Hong_Kong,UTC+8,"1941–1976, 1979 (no DST since 1980)",CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+macau,澳門,Macau,Macau,113.5439,120.0,-25.82,Asia/Macau,UTC+8,1961–1979 (no DST since 1980),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+singapore,新加坡,Singapore,Singapore,103.8198,120.0,-64.72,Asia/Singapore,UTC+8,Shifted from UTC+7:30 to UTC+8 on 1982-01-01; permanent ~-64.7 min solar offset,CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+kuala-lumpur,吉隆坡,Kuala Lumpur,Malaysia,101.6869,120.0,-73.25,Asia/Kuala_Lumpur,UTC+8,Shifted to UTC+8 on 1982-01-01; permanent ~-73.3 min solar offset,CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+penang,檳城,Penang,Malaysia,100.3327,120.0,-78.67,Asia/Kuala_Lumpur,UTC+8,Permanent ~-78.7 min solar offset relative to UTC+8,CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+tokyo,東京,Tokyo,Japan,139.6917,135.0,18.77,Asia/Tokyo,UTC+9,1948–1951 only (no DST since 1952),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+osaka,大阪,Osaka,Japan,135.5023,135.0,2.01,Asia/Tokyo,UTC+9,Near exact UTC+9 meridian (+2.0 min),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+seoul,首爾,Seoul,South Korea,126.978,135.0,-32.09,Asia/Seoul,UTC+9,"1948–1960, 1987–1988; permanent ~-32.1 min solar offset",CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+bangkok,曼谷,Bangkok,Thailand,100.5018,105.0,-17.99,Asia/Bangkok,UTC+7,No DST,CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+jakarta,雅加達,Jakarta,Indonesia,106.8456,105.0,7.38,Asia/Jakarta,UTC+7,No DST,CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+manila,馬尼拉,Manila,Philippines,120.9842,120.0,3.94,Asia/Manila,UTC+8,"1936–1937, 1954, 1978, 1990",CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+ho-chi-minh,胡志明市,Ho Chi Minh City,Vietnam,106.6297,105.0,6.52,Asia/Ho_Chi_Minh,UTC+7,No DST,CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+new-york,紐約,New York,United States,-74.006,-75.0,3.98,America/New_York,UTC-5,Active DST (UTC-4 in summer; subtract 60 min during DST),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+san-francisco,舊金山,San Francisco,United States,-122.4194,-120.0,-9.68,America/Los_Angeles,UTC-8,Active DST (UTC-7 in summer; subtract 60 min during DST),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+los-angeles,洛杉磯,Los Angeles,United States,-118.2437,-120.0,7.03,America/Los_Angeles,UTC-8,Active DST (UTC-7 in summer),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+seattle,西雅圖,Seattle,United States,-122.3321,-120.0,-9.33,America/Los_Angeles,UTC-8,Active DST (UTC-7 in summer),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+boston,波士頓,Boston,United States,-71.0589,-75.0,15.76,America/New_York,UTC-5,Active DST (UTC-4 in summer),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+chicago,芝加哥,Chicago,United States,-87.6298,-90.0,9.48,America/Chicago,UTC-6,Active DST (UTC-5 in summer),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+houston,休斯頓,Houston,United States,-95.3698,-90.0,-21.48,America/Chicago,UTC-6,Active DST (UTC-5 in summer),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+dallas,達拉斯,Dallas,United States,-96.797,-90.0,-27.19,America/Chicago,UTC-6,Active DST (UTC-5 in summer),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+san-jose,聖荷西,San Jose,United States,-121.8863,-120.0,-7.55,America/Los_Angeles,UTC-8,Active DST (UTC-7 in summer),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+washington-dc,華盛頓特區,"Washington, D.C.",United States,-77.0369,-75.0,-8.15,America/New_York,UTC-5,Active DST (UTC-4 in summer),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+honolulu,檀香山,Honolulu,United States,-157.8583,-150.0,-31.43,Pacific/Honolulu,UTC-10,No DST; permanent ~-31.4 min solar offset,CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+vancouver,溫哥華,Vancouver,Canada,-123.1207,-120.0,-12.48,America/Vancouver,UTC-8,Active DST (UTC-7 in summer),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+toronto,多倫多,Toronto,Canada,-79.3832,-75.0,-17.53,America/Toronto,UTC-5,Active DST (UTC-4 in summer),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+montreal,蒙特婁,Montreal,Canada,-73.5673,-75.0,5.73,America/Toronto,UTC-5,Active DST (UTC-4 in summer),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+calgary,卡加利,Calgary,Canada,-114.0719,-105.0,-36.29,America/Edmonton,UTC-7,Active DST (UTC-6 in summer); ~-36.3 min base offset,CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+london,倫敦,London,United Kingdom,-0.1276,0.0,-0.51,Europe/London,UTC+0,Active BST (UTC+1 in summer; subtract 60 min during BST),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+manchester,曼徹斯特,Manchester,United Kingdom,-2.2426,0.0,-8.97,Europe/London,UTC+0,Active BST (UTC+1 in summer),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+paris,巴黎,Paris,France,2.3522,15.0,-50.59,Europe/Paris,UTC+1,Active CEST (UTC+2 in summer); ~-50.6 min base offset,CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+berlin,柏林,Berlin,Germany,13.405,15.0,-6.38,Europe/Berlin,UTC+1,Active CEST (UTC+2 in summer),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+amsterdam,阿姆斯特丹,Amsterdam,Netherlands,4.9041,15.0,-40.38,Europe/Amsterdam,UTC+1,Active CEST (UTC+2 in summer); ~-40.4 min base offset,CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+zurich,蘇黎世,Zurich,Switzerland,8.5417,15.0,-25.83,Europe/Zurich,UTC+1,Active CEST (UTC+2 in summer),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+madrid,馬德里,Madrid,Spain,-3.7038,15.0,-74.82,Europe/Madrid,UTC+1,Active CEST (UTC+2 in summer); ~-74.8 min base offset,CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+rome,羅馬,Rome,Italy,12.4964,15.0,-10.01,Europe/Rome,UTC+1,Active CEST (UTC+2 in summer),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+sydney,雪梨,Sydney,Australia,151.2093,150.0,4.84,Australia/Sydney,UTC+10,Active AEDT (UTC+11 Oct–Apr; subtract 60 min in Southern Hemisphere summer),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+melbourne,墨爾本,Melbourne,Australia,144.9631,150.0,-20.15,Australia/Melbourne,UTC+10,Active AEDT (UTC+11 Oct–Apr),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+brisbane,布里斯本,Brisbane,Australia,153.0251,150.0,12.1,Australia/Brisbane,UTC+10,No DST since 1992,CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+perth,伯斯,Perth,Australia,115.8605,120.0,-16.56,Australia/Perth,UTC+8,"DST trials 1974–1975, 1983–1984, 1991–1992, 2006–2009; no current DST",CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+auckland,奧克蘭,Auckland,New Zealand,174.7633,180.0,-20.95,Pacific/Auckland,UTC+12,Active NZDT (UTC+13 Sep–Apr),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+beijing,北京,Beijing,China,116.4074,120.0,-14.37,Asia/Shanghai,UTC+8,China DST 1986–1991 (subtract 60 min for summer births in 1986–1991),CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+shanghai,上海,Shanghai,China,121.4737,120.0,5.89,Asia/Shanghai,UTC+8,China DST 1986–1991,CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+guangzhou,廣州,Guangzhou,China,113.2644,120.0,-26.94,Asia/Shanghai,UTC+8,China DST 1986–1991; ~-26.9 min base offset,CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+shenzhen,深圳,Shenzhen,China,114.0579,120.0,-23.77,Asia/Shanghai,UTC+8,China DST 1986–1991; ~-23.8 min base offset,CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+chengdu,成都,Chengdu,China,104.0668,120.0,-63.73,Asia/Shanghai,UTC+8,China DST 1986–1991; ~-63.7 min base offset,CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+taichung,台中,Taichung,Taiwan,120.6736,120.0,2.69,Asia/Taipei,UTC+8,"Historical Taiwan DST 1945–1961, 1974–1975, 1979",CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+kaohsiung,高雄,Kaohsiung,Taiwan,120.3014,120.0,1.21,Asia/Taipei,UTC+8,"Historical Taiwan DST 1945–1961, 1974–1975, 1979",CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+dubai,杜拜,Dubai,UAE,55.2708,60.0,-18.92,Asia/Dubai,UTC+4,No DST,CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
+sao-paulo,聖保羅,Sao Paulo,Brazil,-46.6333,-45.0,-6.53,America/Sao_Paulo,UTC-3,Historical DST until 2018–2019; abolished in 2019,CC-BY-4.0,https://canwee.xyz/zh-hant/lifebook/
